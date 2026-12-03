@@ -1,0 +1,25 @@
+# Node dependencies
+node_modules/
+
+# Python virtual environment
+venv/
+.venv/
+ml-services/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Machine learning generated files
+ml-services/models/*.pkl
+ml-services/models/*.joblib
+
+# Build files
+dist/
+build/
+
+# VS Code
+.vscode/
